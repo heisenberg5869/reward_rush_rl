@@ -1,24 +1,3 @@
----
-library_name: custom
-tags:
-- reinforcement-learning
-- dueling-dqn
-- cartpole-v2
-- from-scratch
-model-index:
-- name: dueling-dqn-cartpole
-  results:
-  - task:
-      type: reinforcement-learning
-      name: reinforcement-learning
-    dataset:
-      name: CartPole-v2
-      type: CartPole-v2
-    metrics:
-    - type: mean_reward
-      value: 500.0
-      name: mean_reward
----
 
 # Dueling DQN Agent for CartPole-v2
 
@@ -44,4 +23,5 @@ The agent is trained to balance the pole by applying forces to the cart.
   "buffer_size": 10000,
   "batch_size": 64,
   "target_update_freq": 0.005
+
 }
